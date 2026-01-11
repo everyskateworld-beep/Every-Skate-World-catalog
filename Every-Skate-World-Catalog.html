@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Every Skate World - Catalog</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&amp;family=Open+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    * {
+      font-family: 'Open Sans', sans-serif;
+    }
+    
+    .font-heading {
+      font-family: 'Oswald', sans-serif;
+    }
+    
+    .product-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+    
+    .product-image {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #999;
+      font-size: 14px;
+    }
+    
+    .category-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(10px);
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full bg-white">
+  <div class="h-full w-full overflow-auto"><!-- Header -->
+   <header class="bg-gradient-to-r from-gray-900 to-gray-800 text-white py-12 px-6">
+    <div class="max-w-7xl mx-auto text-center">
+     <h1 id="catalog-title" class="font-heading text-5xl md:text-6xl font-bold mb-4 tracking-wide">EVERY SKATE WORLD</h1>
+     <p id="catalog-subtitle" class="text-xl text-gray-300">Complete Product Catalog</p>
+    </div>
+   </header><!-- INLINE COMPLETE SKATES -->
+   <section class="py-12 px-6 bg-white">
+    <div class="max-w-7xl mx-auto">
+     <div class="category-header bg-white/95 py-4 mb-8 border-b-4 border-blue-600">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-gray-900">INLINE COMPLETE SKATES</h2>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/DashCompleteSkates3X90mm_4.png?v=1746126952&width=1800" alt="DASH Complete Skates 3X90MM" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">DASH COMPLETE SKATES 3X90MM</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/dash_4_x_90_2.png?v=1746126931&width=1800" alt="DASH Complete Skate 4X100MM" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">DASH COMPLETE SKATE 4X100MM</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/3_0fb3a170-5a4c-4ff9-a914-e772443b8bb7.png?v=1744702497&width=1800" alt="DASH Complete Skate 4X110MM" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">DASH COMPLETE SKATE 4X110MM</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_08c745f9-8344-4c72-b1eb-45fd04717233.png?v=1746126834&width=1800" alt="DASH Complete Skate HILO" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">DASH COMPLETE SKATE HILO</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/FLYCompleteSkate4X84_2.png?v=1744790102&width=1800" alt="FLY Complete Skate 4X84MM / 3X100MM" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">FLY COMPLETE SKATE 4X84MM / 3X100MM</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/FlyCompleteSkate4X90mm3X110mm_2.png?v=1744790499&width=1800" alt="FLY Complete Skate 4X90MM / 3X110MM" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">FLY COMPLETE SKATE 4X90MM / 3X110MM</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_e762aff8-92b5-4ab8-a400-d2ef5a74e57e.png?v=1743164640&width=1800" alt="FLY Complete Skate 4X100MM / 3X110MM" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">FLY COMPLETE SKATE 4X100MM / 3X110MM</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/FLY_PACKAGE_4X110_e2d85060-d3b8-4913-9a2c-1f93135dade8.png?v=1746187505&width=1800" alt="FLY Complete Skate 4X110MM" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">FLY COMPLETE SKATE 4X110MM</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_d8be072e-5699-4f46-9a47-c92e54b9b96f.png?v=1745931098&width=1800" alt="TEZ Complete Skate 3X90MM / 3X100MM" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">TEZ COMPLETE SKATE 3X90MM / 3X100MM</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/5_d7ff1085-87ee-4ea0-8f90-a19d24be13dd.png?v=1744031092&width=1800" alt="TEZ Complete Skate 4X84MM" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">TEZ COMPLETE SKATE 4X84MM</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_0574531e-63ff-4252-ac20-735326f39bde.png?v=1744030570&width=1800" alt="TEZ Complete Skate 4X90MM" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">TEZ COMPLETE SKATE 4X90MM</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/4_8142c9b3-8166-4f2c-8d9e-7ae27dec3422.png?v=1745052582&width=1800" alt="TEZ Complete Skate 4X100MM" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">TEZ COMPLETE SKATE 4X100MM</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/3_b0a43627-7606-432f-8224-89f5774a4b73.png?v=1744030855&width=1800" alt="TEZ Complete Skate 4X110MM" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">TEZ COMPLETE SKATE 4X110MM</h3>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- INLINE BOOTS -->
+   <section class="py-12 px-6 bg-gray-50">
+    <div class="max-w-7xl mx-auto">
+     <div class="category-header bg-gray-50/95 py-4 mb-8 border-b-4 border-green-600">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-gray-900">INLINE BOOTS</h2>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/BY4.png?v=1743528983&width=1800" alt="NO #1 Inline Speed Skating Boots" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">NO #1 INLINE SPEED SKATING BOOTS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/4_1040dc3f-42b7-4443-98b2-81663e511e45.png?v=1746254244&width=1800" alt="FLY Inline Speed Skating Boots" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">FLY INLINE SPEED SKATING BOOTS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/7_62d8da09-8c8f-48c4-8374-f923530b8396.png?v=1746126684&width=1800" alt="THE1 Boot" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">THE1 BOOT</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/BY4_d6c30e65-613f-49bf-b548-4348dc44a119.png?v=1746254283&width=1800" alt="DASH Inline Speed Skating Boots" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">DASH INLINE SPEED SKATING BOOTS</h3>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- INLINE FRAMES -->
+   <section class="py-12 px-6 bg-white">
+    <div class="max-w-7xl mx-auto">
+     <div class="category-header bg-white/95 py-4 mb-8 border-b-4 border-red-600">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-gray-900">INLINE FRAMES</h2>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/3_78f633bc-1815-4ac4-8563-6c83ec80534f.png?v=1745304621&width=1800" alt="THE1 Frame 4X110 (SPRINT)" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">THE1 FRAME 4X110 (SPRINT)</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/3_861a97fc-e3b0-4e3a-b2ab-f67ea3e1bd0b.png?v=1745303984&width=1800" alt="THE1 Frame 4X110 (OVERALL)" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">THE1 FRAME 4X110 (OVERALL)</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/3_e9d66013-9e58-4fcd-a2a9-2599ab339ddc.png?v=1745303730&width=1800" alt="THE1 Frame HILO" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">THE1 FRAME HILO</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/The_1_Frame_4x100_1.png?v=1745225944&width=1800" alt="THE1 Frame 4X100 (165/195)" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">THE1 FRAME 4X100 (165/195)</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_8b7ef942-7f9d-4ef0-ae0e-3786e6582855.png?v=1745069093&width=1800" alt="RUSH Frame 4X90 / 3X110" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">RUSH FRAME 4X90 / 3X110</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_fc81f42b-3d79-478f-80de-1316f4678a9c.png?v=1745069134&width=1800" alt="RUSH Frame 4X110" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">RUSH FRAME 4X110</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_26188e2d-77ed-4933-941c-6ed760fe9d70.png?v=1745069107&width=1800" alt="RUSH Frame 4X100 / 3X110" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">RUSH FRAME 4X100 / 3X110</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_23b4032c-0b9b-4832-a6da-0ce5885ad8c9.png?v=1745067970&width=1800" alt="RUSH Frame 4X84 / 3X100" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">RUSH FRAME 4X84 / 3X100</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1.png?v=1742644321&width=1800" alt="DASH Frame 3X90" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">DASH FRAME 3X90</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_8ca745aa-3527-42a4-a231-e028460a42dd.png?v=1742644430&width=1800" alt="DASH Frame HILO 3X110 / 1X100" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">DASH FRAME HILO 3X110 / 1X100</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_dc3cdd9e-29c7-44f2-b979-c4485aa56b4a.png?v=1742644384&width=1800" alt="DASH Frame 4X90" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">DASH FRAME 4X90</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_c4b3c8e4-a065-47d3-878e-4e6e44d123dc.png?v=1742643485&width=1800" alt="DASH Frame 4X100" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">DASH FRAME 4X100</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_4d75bb26-1aec-49d9-8be6-3bd6cda02207.png?v=1742643517&width=1800" alt="DASH Frame 4X110" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">DASH FRAME 4X110</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_aaf6993d-7c74-4494-a011-db0c33009415.png?v=1745067919&width=1800" alt="SR 125 Frame" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SR 125 FRAME</h3>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- INLINE WHEELS -->
+   <section class="py-12 px-6 bg-gray-50">
+    <div class="max-w-7xl mx-auto">
+     <div class="category-header bg-gray-50/95 py-4 mb-8 border-b-4 border-purple-600">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-gray-900">INLINE WHEELS</h2>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/110mm_1_145b3822-d66d-434e-8d04-5edef60f40ae.png?v=1746253613&width=1800" alt="PIPER Race G14 Wheels" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">PIPER RACE G14 WHEELS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/PiperTorchProWheels110XXF.png?v=1746189952&width=1800" alt="PIPER Torch Pro Wheels" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">PIPER TORCH PRO WHEELS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/110mm_1.png?v=1746253645&width=1800" alt="PIPER Pro G14 Wheels" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">PIPER PRO G14 WHEELS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/PiperTimePro100.png?v=1746190653&width=1800" alt="PIPER Time Pro Wheels" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">PIPER TIME PRO WHEELS</h3>
+       </div>
+        <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2"></h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://5.imimg.com/data5/SELLER/Default/2023/10/351387867/DQ/TM/WL/1552558/-ngipdhrrebxej-4x1lk.jpg" alt="Voodoo Wheels" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">VOODOO WHEELS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://www.silasport.com/18093-large_default/mpc-wheel-red-magic-100mm.jpg" alt="Red Magic Wheels" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">RED MAGIC WHEELS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://m.media-amazon.com/images/I/71jALVIoqTL.jpg" alt="Black Magic Wheels" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">BLACK MAGIC WHEELS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://junkwheels.com/cdn/shop/files/JunkKillerXF_1600x.png?v=1661372772" alt="Killer Junk Wheels" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">KILLER JUNK WHEELS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://rollerskateusa.com/wp-content/uploads/2025/05/Bont-Enigma-Skate-Wheel-turbo-110-xfrim.jpg" alt="Enigma Wheels" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">ENIGMA WHEELS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://cdn.skatepro.com/product/520/matter-g13-disc-inline-skate-wheel-dr.webp" alt="Matter Wheels" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">MATTER WHEELS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://www.cadomotus.life/cdn/shop/files/IMG_3247-Photoroom_1200x1200.png?v=1723136492" alt="Road Reaper" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">ROAD REAPER</h3>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- QUAD WHEELS -->
+   <section class="py-12 px-6 bg-white">
+    <div class="max-w-7xl mx-auto">
+     <div class="category-header bg-white/95 py-4 mb-8 border-b-4 border-orange-600">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-gray-900">QUAD WHEELS</h2>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/2_4bc673d7-1765-49db-b9cb-cfbb3806d038.png?v=1745141552&width=1800" alt="CONQR 63.5 MM Track" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">CONQR 63.5 MM TRACK</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/RAGE_2.png?v=1743315070&width=1800" alt="Rage" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">RAGE</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/legend1.png?v=1745140123&width=1800" alt="Legend Track" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">LEGEND TRACK</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/4_cc7654c5-2523-47f7-b493-0890f66bce5e.png?v=1745070865&width=1800" alt="RD King – Rough" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">RD KING – ROUGH</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/RDKING_2.png?v=1743315809&width=1800" alt="RD King – Smooth" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">RD KING – SMOOTH</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/CORSA_2.png?v=1743315328&width=1800" alt="Corsa" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">CORSA</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/CONQRJRXXFirm_2.png?v=1743314860&width=1800" alt="CONQR JR XX Firm" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">CONQR JR XX FIRM</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/2_9f412195-f2cc-42b2-9eb0-244d2c71147b.png?v=1744118460&width=1800" alt="CONQR RD" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">CONQR RD</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/BOSSRoad_2.png?v=1743314550&width=1800" alt="Boss Road" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">BOSS ROAD</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://bepocart.com/cdn/shop/files/Atom_POISON_wheels_Quad_Skate_Wheel_front_view.webp?v=1760002304&width=1000" alt="Poison Wheels" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">POISON WHEELS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://rectoskates.com/cdn/shop/files/DSC_1531.png?v=1752467272" alt="Battle Striker Wheels" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">BATTLE STRIKER WHEELS</h3>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- BEARINGS -->
+   <section class="py-12 px-6 bg-gray-50">
+    <div class="max-w-7xl mx-auto">
+     <div class="category-header bg-gray-50/95 py-4 mb-8 border-b-4 border-teal-600">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-gray-900">BEARINGS</h2>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/2_40e34c1c-51ba-4237-a768-cd159291f262.png?v=1744201608&width=1800" alt="THE1 Bearings" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">THE1 BEARINGS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/4_ddf5395d-8b3e-4c89-8d12-48dae492b3f4.png?v=1744201498&width=1800" alt="SR Black Cobalt Ceramic Bearings" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SR BLACK COBALT CERAMIC BEARINGS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/4_579c9f4c-00ad-484f-a05d-85dcacff3836.png?v=1746085725&width=1800" alt="SR Swiss Race Bearing" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SR SWISS RACE BEARING</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/DashCompleteSkates3X90mm_7.png?v=1746186927&width=1800" alt="Blaze Bearings" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">BLAZE BEARINGS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://5.imimg.com/data5/SELLER/Default/2023/10/352001362/XQ/FX/PR/185251774/power-bearings-swiss-ceramic-skate-bearing-set.jpg" alt="Swiss Gold (Power Bearings)" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SWISS GOLD (POWER BEARINGS)</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://www.livelica.com/cdn/shop/files/Screenshot2023-09-30at9.11.12AM.png?v=1696045290&width=1946" alt="Blackenings (Power Bearings)" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">BLACKENINGS (POWER BEARINGS)</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNnisxT9pR2d5ht-CQL9Y0QO3URd-_-pRIJQ&s" alt="TIZO 11 Ball" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">TIZO 11 BALL</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRivXLtWPL28VbscqnlKRqA5_fBhMXn_Q4AVg&s" alt="TIZO 9 Ball" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">TIZO 9 BALL</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7KCsu8WU1HVQACgg9gWQTQaORJUWWWrBu5Q&s" alt="TIZO Practice Bearing" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">TIZO PRACTICE BEARING</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://m.media-amazon.com/images/I/51y3fk5jHBL._AC_UF1000,1000_QL80_.jpg" alt="Minimiser Bearing" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">MINIMISER BEARING</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://static.wixstatic.com/media/62ca38_a3edf2e7614f4e28b6199f7d13d478f0~mv2.jpeg/v1/fit/w_500,h_500,q_90/file.jpg" alt="Overlap Bearing" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">OVERLAP BEARING</h3>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- SH SKINSUITS -->
+   <section class="py-12 px-6 bg-white">
+    <div class="max-w-7xl mx-auto">
+     <div class="category-header bg-white/95 py-4 mb-8 border-b-4 border-indigo-600">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-gray-900">PLAIN SKINSUITS</h2>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://m.media-amazon.com/images/I/61T4KQvKzZL._AC_UY1100_.jpg" alt="SH Aqua Speed Skating Skin Suit" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SH AQUA SPEED SKATING SKIN SUIT</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://m.media-amazon.com/images/I/51LwLCTie8L.jpg" alt="SH Blue Full Sublimation Speed Skating Suit" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SH BLUE FULL SUBLIMATION SPEED SKATING SUIT</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://m.media-amazon.com/images/I/718-QcOebVL._AC_UY1100_.jpg" alt="SH Black Full Sublimation Speed Skating Suit" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SH BLACK FULL SUBLIMATION SPEED SKATING SUIT</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://m.media-amazon.com/images/I/61ymHHRKF5L._AC_UY1100_.jpg" alt="SH Red Full Sublimation Speed Skating Suit" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SH RED FULL SUBLIMATION SPEED SKATING SUIT</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://m.media-amazon.com/images/I/6117XdOCAGL.jpg" alt="SH Yellow &amp; Light Blue Full Sublimation Speed Skating Suit" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SH YELLOW &amp; LIGHT BLUE FULL SUBLIMATION SPEED SKATING SUIT</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://m.media-amazon.com/images/I/61ukGgJUoQL._AC_UY1100_.jpg" alt="SH Red &amp; Grey Full Sublimation Speed Skating Suit" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SH RED &amp; GREY FULL SUBLIMATION SPEED SKATING SUIT</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://m.media-amazon.com/images/I/51xsP2jOKiL._AC_UY1100_.jpg" alt="SH Yellow Speed Skating Skin Suit (Limited Edition)" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SH YELLOW SPEED SKATING SKIN SUIT (LIMITED EDITION)</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://m.media-amazon.com/images/I/71NafmWKmqL._AC_UY1100_.jpg" alt="SH Green Speed Skating Suit" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SH GREEN SPEED SKATING SUIT</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://m.media-amazon.com/images/I/71fXVbs9bZL._AC_UY1100_.jpg" alt="SH Aqua Full Sublimation Speed Skating Suit" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2"> AQUA FULL SUBLIMATION SPEED SKATING SUIT</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://capricornracing.com/wp-content/uploads/2024/10/red-black-full-sublimation-.jpeg" alt=" Customizable Full Sublimation Speed Skating Suit" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2"> CUSTOMIZABLE FULL SUBLIMATION SPEED SKATING SUIT</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://capricornracing.com/wp-content/uploads/2024/10/warp-most-awaited-skin-suit-design.jpeg" alt=" Racing Aero Suit – White Edition (With Aero Lines)" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SH RACING AERO SUIT – WHITE EDITION (WITH AERO LINES)</h3>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- OTHER SKINSUITS -->
+   <section class="py-12 px-6 bg-gray-50">
+    <div class="max-w-7xl mx-auto">
+     <div class="category-header bg-gray-50/95 py-4 mb-8 border-b-4 border-pink-600">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-gray-900">OTHER SKINSUITS</h2>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/blackskinsuit_1.png?v=1745143687&width=1800" alt="Aerodynamic Skinsuits – Black" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">AERODYNAMIC SKINSUITS – BLACK</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/blueskinsuit_1.png?v=1745143485&width=1800" alt="Aerodynamic Skinsuits – Blue" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">AERODYNAMIC SKINSUITS – BLUE</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/goldblackskinsuit_1.png?v=1745143747&width=1800" alt="THE1 Aerodynamic Skinsuits – Black &amp; Gold" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">THE1 AERODYNAMIC SKINSUITS – BLACK &amp; GOLD</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/whiteskinsuit_1.png?v=1745142930&width=1800" alt="THE1 Aerodynamic Skinsuits – White" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">THE1 AERODYNAMIC SKINSUITS – WHITE</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://www.livelica.com/cdn/shop/files/WhatsAppImage2024-03-04at9.59.18PM_1.jpg?v=1711788632" alt="Livelica Skinsuit" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">LIVELICA SKINSUIT</h3>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- ACCESSORIES -->
+   <section class="py-12 px-6 bg-white">
+    <div class="max-w-7xl mx-auto">
+     <div class="category-header bg-white/95 py-4 mb-8 border-b-4 border-yellow-600">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-gray-900">ACCESSORIES</h2>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/Green_50b924a2-f7ba-49f7-a8f9-6dbe1626231e.png?v=1744808537&width=1800" alt="SR Trolley Back Pack – Green" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SR TROLLEY BACK PACK – GREEN</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/Red.png?v=1744808486&width=1800" alt="SR Trolley Back Pack – Red" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SR TROLLEY BACK PACK – RED</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/BLACK_1.png?v=1744788247&width=1800" alt="SR Back Pack – Black" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SR BACK PACK – BLACK</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/PINK.png?v=1744788327&width=1800" alt="SR Back Pack – Pink" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SR BACK PACK – PINK</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/BLUE_1.png?v=1744536762&width=1800" alt="SR Back Pack – Blue" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SR BACK PACK – BLUE</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_bb39cd7f-8829-4051-bd3c-37b6c533cfb4.png?v=1744788070&width=1800" alt="SR Back Pack – White" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SR BACK PACK – WHITE</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_0fea6699-019d-4209-8ada-7b3b6b8c84f3.png?v=1743226710&width=1800" alt="JR Speed Sunglasses" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">JR SPEED SUNGLASSES</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_2759ebe8-ee07-40ae-8734-dcc7c35898dd.png?v=1743227137&width=1800" alt="iSafe Sunglasses" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">ISAFE SUNGLASSES</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1_244c9f4b-7d2f-43c2-8df0-a4300e0c05ba.png?v=1743167693&width=1800" alt="SR #1 Sunglasses" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SR #1 SUNGLASSES</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/sunglassspeed_1.png?v=1745144023&width=1800" alt="Sunglass Speed" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SUNGLASS SPEED</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/SRlaces.png?v=1743228736&width=1800" alt="Simmons Rasna Laces" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SIMMONS RASNA LACES</h3>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- TOOLS & SPARES -->
+   <section class="py-12 px-6 bg-gray-50">
+    <div class="max-w-7xl mx-auto">
+     <div class="category-header bg-gray-50/95 py-4 mb-8 border-b-4 border-gray-600">
+      <h2 class="font-heading text-3xl md:text-4xl font-bold text-gray-900">TOOLS &amp; SPARES</h2>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/SRAxles_1.png?v=1743228554&width=1800" alt="SR Axels (Set of 8)" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SR AXELS (SET OF 8)</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/Spacers.png?v=1745664666&width=1800" alt="SR Spacers" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SR SPACERS</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/SRBuckles.png?v=1743227429&width=1800" alt="SR Spider Buckles" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SR SPIDER BUCKLES</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/SRTools.png?v=1745665151&width=1800" alt="SR Tool" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">SR TOOL</h3>
+       </div>
+      </div>
+      <div class="product-card bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+       <div class="product-image"><img src="https://simmonsrana.com/cdn/shop/files/1HighSpeedRacingOil_2.png?v=1743227819&width=1800" alt="#1 High-Speed Racing Oil" class="w-full h-full object-cover">
+       </div>
+       <div class="p-6">
+        <h3 class="font-heading text-xl font-semibold text-gray-900 mb-2">#1 HIGH-SPEED RACING OIL</h3>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="bg-gray-900 text-white py-8 px-6">
+    <div class="max-w-7xl mx-auto text-center">
+     <p class="text-gray-400">© 2025 Every Skate World. All rights reserved.</p>
+    </div>
+   </footer>
+  </div>
+  <script>
+    const defaultConfig = {
+      catalog_title: 'EVERY SKATE WORLD',
+      catalog_subtitle: 'Complete Product Catalog'
+    };
+    
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange: async (config) => {
+          const title = config.catalog_title || defaultConfig.catalog_title;
+          const subtitle = config.catalog_subtitle || defaultConfig.catalog_subtitle;
+          
+          document.getElementById('catalog-title').textContent = title;
+          document.getElementById('catalog-subtitle').textContent = subtitle;
+        },
+        mapToCapabilities: (config) => ({
+          recolorables: [],
+          borderables: [],
+          fontEditable: undefined,
+          fontSizeable: undefined
+        }),
+        mapToEditPanelValues: (config) => new Map([
+          ['catalog_title', config.catalog_title || defaultConfig.catalog_title],
+          ['catalog_subtitle', config.catalog_subtitle || defaultConfig.catalog_subtitle]
+        ])
+      });
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9bc39c87870845af',t:'MTc2ODEyNjA5MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
